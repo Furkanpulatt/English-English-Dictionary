@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sözlük Projesi</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+    <h1 class="heading">English-English Dictionary</h1>
+    <input type="text" class="word" id="word" placeholder="Enter a word" />
+    <button type="button">Translate</button>
+    <div class="translateDiv" id="translateDiv">
+        <p>Word: <span class="title" id="title"></span></p>
+        <p>Meaning: <span class="meaning" id="meaning"></span></p>
+        <audio controls id="audio" style="display:none;"></audio>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
